@@ -1,0 +1,1001 @@
+record_id,event_date,category,region,sales_amount,quantity,status,processed_timestamp
+94,Mar 15 2024,Grocery,Karachi,1248.04,5,Pending,2024-03-15
+93,17-05-2024,Clothing,Lahore,1668.17,15,Completed,2024-05-17
+601,19-09-2024,Clothing,Islamabad,2692.48,11,Pending,2024-09-19
+340,2024/07/18,Grocery,Islamabad,2376.68,1,Pending,2024-07-18
+604,2024/07/12,Clothing,Lahore,357.0,11,Completed,2024-07-12
+724,2024/06/09,Clothing,Karachi,3747.06,14,Pending,2024-06-09
+202,Apr 30 2024,Clothing,Karachi,4497.66,4,Completed,2024-04-30
+514,May 26 2024,Clothing,Islamabad,535.76,15,Completed,2024-05-26
+668,2024/02/17,Electronics,Islamabad,2426.18,9,Completed,2024-02-17
+21,02-09-2024,Electronics,Karachi,4525.99,12,Completed,2024-09-02
+4,2024/05/27,Electronics,Islamabad,156.3,16,Pending,2024-05-27
+333,12-03-2024,Grocery,Islamabad,1417.86,3,Unknown,2024-03-12
+39,10/02/2024,Grocery,Karachi,1017.27,6,Completed,2024-02-10
+141,27-08-2024,Clothing,Islamabad,4147.17,17,Pending,2024-08-27
+587,17/11/2024,Electronics,Karachi,4311.59,8,Completed,2024-11-17
+870,Oct 28 2024,Clothing,Karachi,3912.47,4,Pending,2024-10-28
+946,May 23 2024,Grocery,Lahore,2525.27,18,Pending,2024-05-23
+438,Mar 31 2024,Grocery,Lahore,337.58,12,Completed,2024-03-31
+973,20-04-2024,Grocery,Karachi,3502.61,0,Completed,2024-04-20
+18,Apr 12 2024,Clothing,Unknown,2386.61,16,Pending,2024-04-12
+161,18-11-2024,Electronics,Karachi,3287.12,0,Completed,2024-11-18
+670,Mar 21 2024,Clothing,Islamabad,3161.41,17,Completed,2024-03-21
+285,02-05-2024,Clothing,Lahore,492.91,6,Unknown,2024-05-02
+991,20/12/2024,Electronics,Islamabad,2201.81,2,Completed,2024-12-20
+33,29-10-2024,Grocery,Karachi,2224.68,11,Pending,2024-10-29
+764,2024/05/26,Electronics,Islamabad,324.07,3,Completed,2024-05-26
+831,07/01/2024,Clothing,Islamabad,846.25,13,Completed,2024-01-07
+326,Sep 18 2024,Clothing,Karachi,668.37,0,Pending,2024-09-18
+113,29-09-2024,Clothing,Islamabad,3120.41,17,Pending,2024-09-29
+817,12-06-2024,Grocery,Lahore,1106.55,16,Completed,2024-06-12
+501,29-07-2024,Clothing,Karachi,4851.67,10,Completed,2024-07-29
+960,2024/02/17,Grocery,Islamabad,769.65,5,Completed,2024-02-17
+938,Sep 26 2024,Grocery,Lahore,3600.87,9,Completed,2024-09-26
+940,2024/09/02,Clothing,Lahore,3582.75,4,Pending,2024-09-02
+574,Mar 01 2024,Clothing,Lahore,4165.34,20,Pending,2024-03-01
+317,13-04-2024,Clothing,Lahore,356.05,2,Pending,2024-04-13
+399,20/11/2024,Clothing,Islamabad,4724.1,4,Completed,2024-11-20
+503,26/03/2024,Electronics,Islamabad,329.27,14,Completed,2024-03-26
+576,2024/10/25,Clothing,Lahore,2349.8,0,Pending,2024-10-25
+997,13-02-2024,Electronics,Lahore,4818.02,7,Pending,2024-02-13
+659,06/02/2024,Grocery,Lahore,3817.22,20,Completed,2024-02-06
+571,21/10/2024,Electronics,Lahore,3481.82,5,Pending,2024-10-21
+654,Dec 18 2024,Grocery,Islamabad,2154.34,2,Completed,2024-12-18
+219,21/06/2024,Grocery,Islamabad,3100.12,20,Unknown,2024-06-21
+156,2024/10/10,Electronics,Islamabad,2086.46,4,Completed,2024-10-10
+916,2024/04/04,Electronics,Lahore,2906.7,9,Unknown,2024-04-04
+53,25-07-2024,Clothing,Karachi,3010.88,14,Unknown,2024-07-25
+872,2024/02/04,Grocery,Karachi,2421.96,2,Completed,2024-02-04
+835,05/08/2024,Clothing,Lahore,4350.65,7,Pending,2024-08-05
+258,Mar 02 2024,Clothing,Lahore,1394.65,8,Pending,2024-03-02
+481,08-12-2024,Grocery,Karachi,167.58,10,Completed,2024-12-08
+543,29/08/2024,Electronics,Lahore,169.06,18,Unknown,2024-08-29
+133,13-08-2024,Grocery,Islamabad,549.64,7,Pending,2024-08-13
+44,2024/06/29,Electronics,Karachi,2853.81,19,Pending,2024-06-29
+706,Feb 21 2024,Electronics,Karachi,861.61,12,Completed,2024-02-21
+723,07/02/2024,Grocery,Islamabad,2143.05,10,Completed,2024-02-07
+730,Sep 19 2024,Clothing,Islamabad,4813.54,17,Pending,2024-09-19
+442,Jun 16 2024,Clothing,Unknown,2302.5,6,Pending,2024-06-16
+117,15-01-2024,Grocery,Karachi,1127.38,17,Pending,2024-01-15
+74,Apr 21 2024,Clothing,Lahore,4782.16,13,Pending,2024-04-21
+674,Apr 05 2024,Clothing,Karachi,4416.48,11,Completed,2024-04-05
+898,Dec 20 2024,Grocery,Karachi,250.49,4,Pending,2024-12-20
+325,19-05-2024,Grocery,Lahore,3045.72,9,Completed,2024-05-19
+143,05/02/2024,Grocery,Islamabad,2865.45,0,Pending,2024-02-05
+713,20-07-2024,Grocery,Islamabad,2249.64,0,Unknown,2024-07-20
+573,04-08-2024,Clothing,Karachi,2030.92,13,Pending,2024-08-04
+866,Jan 31 2024,Grocery,Lahore,4873.39,3,Pending,2024-01-31
+505,31-10-2024,Electronics,Karachi,2408.6,0,Pending,2024-10-31
+701,15-04-2024,Clothing,Lahore,4037.69,13,Pending,2024-04-15
+584,2024/02/22,Clothing,Islamabad,1432.26,0,Completed,2024-02-22
+77,30-10-2024,Clothing,Lahore,4504.67,10,Pending,2024-10-30
+475,24/10/2024,Electronics,Islamabad,3707.2,14,Unknown,2024-10-24
+579,15/12/2024,Electronics,Lahore,257.83,18,Completed,2024-12-15
+943,21/04/2024,Grocery,Lahore,4961.94,10,Completed,2024-04-21
+993,17-10-2024,Clothing,Lahore,4493.29,3,Completed,2024-10-17
+256,2024/11/21,Electronics,Unknown,2382.03,0,Pending,2024-11-21
+740,2024/02/16,Grocery,Lahore,3152.63,10,Completed,2024-02-16
+91,27/06/2024,Clothing,Islamabad,4174.94,19,Pending,2024-06-27
+330,Sep 07 2024,Grocery,Islamabad,2479.08,2,Completed,2024-09-07
+296,2024/03/02,Electronics,Lahore,4583.48,16,Completed,2024-03-02
+101,07-01-2024,Electronics,Karachi,3217.72,9,Completed,2024-01-07
+359,20/07/2024,Grocery,Lahore,3243.39,6,Completed,2024-07-20
+6,Sep 19 2024,Electronics,Karachi,539.36,0,Completed,2024-09-19
+546,Mar 14 2024,Electronics,Lahore,3876.57,4,Pending,2024-03-14
+852,2024/10/04,Grocery,Karachi,743.5,19,Completed,2024-10-04
+907,17/11/2024,Grocery,Islamabad,446.39,2,Pending,2024-11-17
+316,2024/05/31,Grocery,Karachi,4313.05,2,Completed,2024-05-31
+416,2024/03/28,Electronics,Lahore,1102.03,11,Pending,2024-03-28
+127,15/06/2024,Electronics,Islamabad,297.34,0,Completed,2024-06-15
+641,12-01-2024,Clothing,Karachi,2117.22,20,Pending,2024-01-12
+856,2024/02/24,Electronics,Lahore,3231.06,6,Completed,2024-02-24
+70,Dec 10 2024,Clothing,Karachi,875.64,14,Completed,2024-12-10
+810,Jan 21 2024,Clothing,Islamabad,633.59,18,Pending,2024-01-21
+489,22-03-2024,Clothing,Karachi,3181.73,14,Completed,2024-03-22
+776,2024/01/17,Clothing,Karachi,4458.67,16,Completed,2024-01-17
+427,02/09/2024,Electronics,Karachi,950.68,15,Completed,2024-09-02
+929,18-06-2024,Clothing,Unknown,4105.58,12,Completed,2024-06-18
+889,20-04-2024,Electronics,Karachi,1042.17,7,Pending,2024-04-20
+748,2024/07/13,Clothing,Lahore,4590.74,18,Pending,2024-07-13
+391,26/10/2024,Clothing,Lahore,2130.56,13,Pending,2024-10-26
+444,2024/01/25,Electronics,Lahore,2059.87,11,Completed,2024-01-25
+661,21-10-2024,Grocery,Islamabad,2792.05,4,Completed,2024-10-21
+49,29-05-2024,Clothing,Lahore,1378.21,3,Completed,2024-05-29
+517,09-02-2024,Electronics,Unknown,2581.72,2,Completed,2024-02-09
+645,08-10-2024,Electronics,Lahore,3110.0,8,Completed,2024-10-08
+14,Nov 16 2024,Grocery,Islamabad,3601.16,18,Completed,2024-11-16
+100,2024/11/09,Grocery,Islamabad,4271.52,16,Completed,2024-11-09
+871,26/12/2024,Clothing,Karachi,4645.66,15,Completed,2024-12-26
+15,13/10/2024,Grocery,Unknown,2785.93,17,Pending,2024-10-13
+405,12-01-2024,Electronics,Karachi,4464.56,15,Pending,2024-01-12
+72,2024/07/28,Electronics,Lahore,512.62,12,Unknown,2024-07-28
+925,24-11-2024,Grocery,Lahore,1061.9,14,Pending,2024-11-24
+266,Jun 18 2024,Grocery,Lahore,4293.37,9,Completed,2024-06-18
+785,17-11-2024,Clothing,Islamabad,1542.61,16,Pending,2024-11-17
+142,Feb 20 2024,Clothing,Karachi,282.43,19,Completed,2024-02-20
+272,2024/12/27,Electronics,Islamabad,4341.6,8,Completed,2024-12-27
+449,13-10-2024,Clothing,Karachi,1488.59,9,Completed,2024-10-13
+482,Jul 20 2024,Electronics,Islamabad,4649.74,4,Unknown,2024-07-20
+450,Dec 04 2024,Clothing,Lahore,3045.28,19,Completed,2024-12-04
+47,15/05/2024,Electronics,Islamabad,939.25,2,Completed,2024-05-15
+990,Dec 07 2024,Clothing,Islamabad,198.51,6,Completed,2024-12-07
+609,23-12-2024,Clothing,Islamabad,1760.43,9,Pending,2024-12-23
+185,07-10-2024,Electronics,Karachi,1145.3,10,Pending,2024-10-07
+144,2024/10/21,Grocery,Islamabad,2749.84,5,Completed,2024-10-21
+528,2024/02/18,Clothing,Karachi,4372.86,7,Pending,2024-02-18
+533,10-12-2024,Electronics,Lahore,1331.44,0,Pending,2024-12-10
+419,27/10/2024,Electronics,Lahore,644.51,13,Pending,2024-10-27
+234,Aug 20 2024,Grocery,Islamabad,2261.35,5,Unknown,2024-08-20
+3,08/09/2024,Grocery,Karachi,112.42,3,Unknown,2024-09-08
+987,29/02/2024,Electronics,Islamabad,1632.6,0,Completed,2024-02-29
+407,21/09/2024,Grocery,Islamabad,2607.15,0,Pending,2024-09-21
+962,Feb 02 2024,Clothing,Karachi,4578.48,0,Completed,2024-02-02
+97,13-12-2024,Grocery,Islamabad,2631.78,14,Completed,2024-12-13
+775,04/09/2024,Clothing,Lahore,3390.54,5,Unknown,2024-09-04
+493,01-11-2024,Grocery,Karachi,2150.54,14,Pending,2024-11-01
+386,Sep 13 2024,Electronics,Islamabad,1909.55,17,Completed,2024-09-13
+322,Jun 15 2024,Clothing,Karachi,630.74,3,Completed,2024-06-15
+625,15-02-2024,Electronics,Islamabad,160.62,2,Completed,2024-02-15
+225,11-05-2024,Electronics,Karachi,1169.59,0,Completed,2024-05-11
+926,Dec 14 2024,Clothing,Lahore,1044.6,10,Completed,2024-12-14
+777,19-02-2024,Electronics,Karachi,2936.65,10,Completed,2024-02-19
+284,2024/12/29,Grocery,Lahore,4500.75,10,Unknown,2024-12-29
+278,Oct 13 2024,Electronics,Lahore,368.14,1,Pending,2024-10-13
+738,Dec 19 2024,Electronics,Islamabad,420.07,20,Completed,2024-12-19
+263,04/08/2024,Grocery,Islamabad,2219.35,3,Pending,2024-08-04
+982,Aug 07 2024,Grocery,Unknown,4213.31,14,Completed,2024-08-07
+404,2024/09/13,Clothing,Islamabad,1751.14,11,Pending,2024-09-13
+876,2024/05/25,Electronics,Islamabad,180.92,1,Completed,2024-05-25
+60,2024/08/05,Electronics,Karachi,2134.96,13,Completed,2024-08-05
+969,12-12-2024,Clothing,Islamabad,4846.17,2,Pending,2024-12-12
+697,24-11-2024,Grocery,Lahore,926.3,8,Completed,2024-11-24
+520,2024/11/08,Grocery,Islamabad,4615.74,12,Pending,2024-11-08
+58,Oct 14 2024,Electronics,Lahore,894.41,4,Unknown,2024-10-14
+8,2024/01/13,Clothing,Karachi,2359.26,3,Pending,2024-01-13
+85,01-03-2024,Clothing,Islamabad,4556.55,4,Pending,2024-03-01
+129,14-09-2024,Clothing,Lahore,2171.92,14,Unknown,2024-09-14
+190,Mar 30 2024,Grocery,Karachi,283.5,20,Completed,2024-03-30
+994,Apr 04 2024,Clothing,Islamabad,1771.08,18,Pending,2024-04-04
+800,2024/12/14,Clothing,Islamabad,3598.89,5,Completed,2024-12-14
+271,09/06/2024,Grocery,Lahore,686.36,9,Completed,2024-06-09
+789,09-05-2024,Electronics,Islamabad,4925.11,12,Completed,2024-05-09
+200,2024/02/13,Electronics,Lahore,1165.0,4,Pending,2024-02-13
+567,20/02/2024,Electronics,Lahore,2316.93,16,Completed,2024-02-20
+771,20/04/2024,Clothing,Lahore,3195.76,17,Completed,2024-04-20
+125,24-11-2024,Grocery,Islamabad,4791.47,10,Completed,2024-11-24
+332,2024/07/17,Grocery,Karachi,1505.69,5,Completed,2024-07-17
+849,31-08-2024,Grocery,Islamabad,4361.54,4,Completed,2024-08-31
+591,04/01/2024,Clothing,Lahore,2098.7,3,Pending,2024-01-04
+523,12/04/2024,Electronics,Lahore,3097.46,7,Completed,2024-04-12
+914,Dec 07 2024,Electronics,Islamabad,4086.87,0,Completed,2024-12-07
+544,2024/06/19,Grocery,Islamabad,695.97,20,Pending,2024-06-19
+293,29-12-2024,Electronics,Karachi,3013.76,17,Unknown,2024-12-29
+508,2024/12/24,Electronics,Karachi,2877.7,4,Pending,2024-12-24
+536,2024/11/29,Grocery,Unknown,697.89,13,Unknown,2024-11-29
+431,19/09/2024,Clothing,Islamabad,596.12,0,Pending,2024-09-19
+321,19-01-2024,Grocery,Islamabad,4905.62,1,Completed,2024-01-19
+295,16/12/2024,Electronics,Islamabad,2155.56,12,Pending,2024-12-16
+860,2024/04/29,Electronics,Islamabad,3838.61,2,Pending,2024-04-29
+945,27-08-2024,Clothing,Karachi,4062.7,19,Completed,2024-08-27
+509,16-08-2024,Electronics,Islamabad,2805.74,17,Pending,2024-08-16
+733,05-10-2024,Clothing,Karachi,1539.67,4,Completed,2024-10-05
+246,May 21 2024,Grocery,Lahore,4594.05,5,Completed,2024-05-21
+568,2024/08/27,Electronics,Lahore,1582.69,11,Unknown,2024-08-27
+547,17/09/2024,Grocery,Lahore,2803.15,11,Completed,2024-09-17
+560,2024/09/26,Clothing,Lahore,110.88,0,Unknown,2024-09-26
+474,Oct 31 2024,Grocery,Islamabad,1279.08,14,Unknown,2024-10-31
+254,Nov 29 2024,Clothing,Karachi,1089.08,9,Unknown,2024-11-29
+214,Jun 08 2024,Clothing,Islamabad,988.28,14,Unknown,2024-06-08
+686,Oct 28 2024,Electronics,Islamabad,1598.16,9,Completed,2024-10-28
+999,05/06/2024,Electronics,Islamabad,3200.04,7,Pending,2024-06-05
+525,11-02-2024,Electronics,Karachi,2534.38,0,Completed,2024-02-11
+698,Feb 21 2024,Electronics,Unknown,4817.44,12,Completed,2024-02-21
+676,2024/06/14,Clothing,Lahore,3828.46,0,Completed,2024-06-14
+526,Sep 30 2024,Grocery,Lahore,278.52,0,Unknown,2024-09-30
+743,03/01/2024,Grocery,Karachi,4247.28,7,Unknown,2024-01-03
+164,2024/12/24,Grocery,Lahore,2782.52,0,Unknown,2024-12-24
+855,21/06/2024,Clothing,Karachi,1754.11,0,Pending,2024-06-21
+17,17-01-2024,Electronics,Islamabad,4037.38,16,Completed,2024-01-17
+183,15/08/2024,Clothing,Karachi,2285.14,20,Pending,2024-08-15
+361,09-08-2024,Grocery,Islamabad,2141.86,19,Completed,2024-08-09
+371,22/08/2024,Clothing,Islamabad,1684.91,10,Unknown,2024-08-22
+446,Apr 30 2024,Grocery,Karachi,1123.77,11,Pending,2024-04-30
+311,12/03/2024,Grocery,Islamabad,3505.52,17,Completed,2024-03-12
+251,15/01/2024,Clothing,Lahore,1339.8,0,Pending,2024-01-15
+606,Mar 12 2024,Grocery,Islamabad,4298.93,5,Completed,2024-03-12
+43,26/11/2024,Clothing,Islamabad,2770.79,6,Completed,2024-11-26
+519,13/04/2024,Electronics,Lahore,1824.93,6,Pending,2024-04-13
+23,01/01/2024,Grocery,Islamabad,4667.67,0,Pending,2024-01-01
+768,2024/08/27,Clothing,Karachi,4228.98,18,Unknown,2024-08-27
+626,Sep 07 2024,Clothing,Karachi,1492.71,0,Pending,2024-09-07
+812,2024/04/04,Clothing,Karachi,4204.88,11,Completed,2024-04-04
+290,Jan 23 2024,Electronics,Lahore,2151.51,2,Pending,2024-01-23
+107,23/01/2024,Electronics,Islamabad,3697.83,8,Pending,2024-01-23
+928,2024/02/03,Grocery,Karachi,2880.72,0,Completed,2024-02-03
+26,Sep 08 2024,Electronics,Unknown,1192.35,19,Unknown,2024-09-08
+470,Apr 22 2024,Electronics,Lahore,4858.61,15,Pending,2024-04-22
+181,14-07-2024,Electronics,Islamabad,2977.58,4,Completed,2024-07-14
+196,2024/09/26,Grocery,Islamabad,3151.79,12,Completed,2024-09-26
+221,19-08-2024,Clothing,Islamabad,1855.48,12,Pending,2024-08-19
+622,Jan 07 2024,Clothing,Lahore,4521.84,9,Pending,2024-01-07
+63,12/01/2024,Electronics,Karachi,2751.63,14,Unknown,2024-01-12
+705,01-01-2024,Electronics,Karachi,2871.08,4,Completed,2024-01-01
+562,Jun 02 2024,Grocery,Islamabad,214.02,8,Completed,2024-06-02
+757,26-02-2024,Grocery,Lahore,3995.09,18,Completed,2024-02-26
+675,10/06/2024,Clothing,Karachi,3707.45,0,Completed,2024-06-10
+28,2024/10/27,Clothing,Islamabad,2118.99,5,Unknown,2024-10-27
+378,Jun 27 2024,Clothing,Lahore,3811.35,2,Pending,2024-06-27
+602,Mar 28 2024,Electronics,Islamabad,1730.3,7,Pending,2024-03-28
+970,Jan 07 2024,Clothing,Karachi,2737.56,0,Pending,2024-01-07
+682,Mar 12 2024,Electronics,Islamabad,1502.83,18,Completed,2024-03-12
+289,20-02-2024,Clothing,Karachi,973.6,19,Completed,2024-02-20
+597,27-10-2024,Grocery,Lahore,4632.87,0,Completed,2024-10-27
+814,Jan 14 2024,Electronics,Unknown,767.91,16,Completed,2024-01-14
+109,10-05-2024,Grocery,Karachi,4210.91,2,Unknown,2024-05-10
+967,17/01/2024,Electronics,Islamabad,985.15,0,Unknown,2024-01-17
+389,19-04-2024,Clothing,Lahore,3260.48,13,Completed,2024-04-19
+804,2024/08/14,Grocery,Islamabad,2729.77,0,Completed,2024-08-14
+797,16-12-2024,Electronics,Lahore,3833.35,5,Pending,2024-12-16
+865,17-09-2024,Grocery,Islamabad,2348.44,0,Completed,2024-09-17
+956,2024/01/13,Grocery,Lahore,2472.68,18,Pending,2024-01-13
+781,25-03-2024,Clothing,Karachi,812.0,0,Pending,2024-03-25
+734,Jul 30 2024,Clothing,Lahore,1725.23,17,Completed,2024-07-30
+103,08/07/2024,Electronics,Islamabad,3492.93,18,Completed,2024-07-08
+638,May 12 2024,Electronics,Islamabad,4424.6,0,Unknown,2024-05-12
+616,2024/10/06,Grocery,Karachi,2063.51,15,Unknown,2024-10-06
+88,2024/06/08,Clothing,Karachi,924.87,14,Pending,2024-06-08
+348,2024/11/16,Grocery,Islamabad,2108.12,11,Completed,2024-11-16
+41,22-09-2024,Grocery,Islamabad,688.52,0,Unknown,2024-09-22
+599,22/02/2024,Grocery,Islamabad,1634.87,16,Completed,2024-02-22
+594,Oct 09 2024,Electronics,Unknown,2425.91,0,Pending,2024-10-09
+394,Jan 15 2024,Grocery,Karachi,2355.06,15,Pending,2024-01-15
+299,19/02/2024,Grocery,Unknown,2133.03,17,Completed,2024-02-19
+957,27-11-2024,Electronics,Islamabad,208.49,0,Completed,2024-11-27
+687,19/04/2024,Grocery,Karachi,3045.61,1,Pending,2024-04-19
+729,18-03-2024,Electronics,Lahore,268.43,5,Pending,2024-03-18
+417,23-06-2024,Electronics,Karachi,2701.99,16,Pending,2024-06-23
+82,Feb 02 2024,Clothing,Karachi,1159.34,5,Pending,2024-02-02
+736,2024/10/11,Clothing,Unknown,3957.29,18,Completed,2024-10-11
+981,15-12-2024,Electronics,Islamabad,3779.86,17,Pending,2024-12-15
+62,Oct 04 2024,Grocery,Islamabad,4456.82,5,Completed,2024-10-04
+595,18/06/2024,Grocery,Karachi,1498.62,5,Pending,2024-06-18
+98,Nov 27 2024,Clothing,Lahore,4622.17,6,Completed,2024-11-27
+660,2024/07/01,Grocery,Karachi,4211.05,16,Completed,2024-07-01
+884,2024/02/29,Electronics,Karachi,2690.42,0,Completed,2024-02-29
+59,20/01/2024,Electronics,Islamabad,1834.8,10,Completed,2024-01-20
+356,2024/04/17,Electronics,Karachi,653.78,16,Pending,2024-04-17
+301,16-05-2024,Electronics,Islamabad,4481.4,6,Pending,2024-05-16
+935,19/07/2024,Grocery,Lahore,4191.46,9,Pending,2024-07-19
+580,2024/01/20,Clothing,Karachi,1907.62,19,Completed,2024-01-20
+862,Sep 01 2024,Grocery,Unknown,2977.74,1,Completed,2024-09-01
+360,2024/09/29,Electronics,Unknown,1160.64,3,Completed,2024-09-29
+464,2024/12/21,Electronics,Islamabad,867.25,3,Completed,2024-12-21
+532,2024/04/29,Electronics,Islamabad,745.89,1,Pending,2024-04-29
+614,Jun 10 2024,Electronics,Islamabad,4560.25,3,Completed,2024-06-10
+261,28-06-2024,Electronics,Islamabad,4520.73,0,Completed,2024-06-28
+112,2024/04/21,Electronics,Islamabad,4328.37,17,Pending,2024-04-21
+613,25-09-2024,Grocery,Islamabad,4591.44,19,Pending,2024-09-25
+834,Aug 31 2024,Electronics,Lahore,2958.88,6,Completed,2024-08-31
+840,2024/08/11,Clothing,Karachi,3431.6,18,Completed,2024-08-11
+823,29/09/2024,Electronics,Lahore,1069.68,0,Pending,2024-09-29
+685,20-10-2024,Electronics,Islamabad,1771.24,9,Pending,2024-10-20
+700,2024/09/05,Electronics,Islamabad,436.57,10,Pending,2024-09-05
+422,Mar 04 2024,Clothing,Unknown,1665.65,4,Completed,2024-03-04
+873,04-05-2024,Clothing,Lahore,221.03,16,Completed,2024-05-04
+944,2024/11/20,Clothing,Karachi,3654.08,9,Completed,2024-11-20
+744,2024/05/10,Clothing,Lahore,4652.77,2,Completed,2024-05-10
+918,Oct 13 2024,Clothing,Islamabad,1619.67,2,Completed,2024-10-13
+821,11-09-2024,Electronics,Islamabad,2472.27,17,Completed,2024-09-11
+794,Aug 29 2024,Electronics,Karachi,2566.03,8,Pending,2024-08-29
+255,20/11/2024,Grocery,Karachi,4008.27,18,Completed,2024-11-20
+829,03-09-2024,Electronics,Islamabad,744.06,0,Pending,2024-09-03
+20,2024/12/18,Grocery,Karachi,2319.31,0,Pending,2024-12-18
+950,Jul 02 2024,Grocery,Lahore,4865.36,7,Completed,2024-07-02
+913,05-05-2024,Clothing,Islamabad,2636.98,3,Pending,2024-05-05
+656,2024/07/06,Grocery,Karachi,1689.12,0,Pending,2024-07-06
+905,14-09-2024,Grocery,Lahore,3260.54,9,Pending,2024-09-14
+382,Apr 01 2024,Clothing,Islamabad,3168.34,7,Pending,2024-04-01
+915,03/11/2024,Clothing,Islamabad,3949.14,1,Unknown,2024-11-03
+951,25/12/2024,Grocery,Lahore,4195.08,2,Pending,2024-12-25
+550,Feb 21 2024,Electronics,Islamabad,2796.95,10,Completed,2024-02-21
+726,Jan 19 2024,Grocery,Islamabad,4617.16,6,Completed,2024-01-19
+492,2024/12/02,Electronics,Islamabad,2009.25,6,Pending,2024-12-02
+665,15-11-2024,Electronics,Islamabad,4788.06,0,Pending,2024-11-15
+242,Mar 17 2024,Clothing,Islamabad,1334.99,4,Pending,2024-03-17
+932,2024/05/02,Clothing,Karachi,2706.2,7,Completed,2024-05-02
+287,03/01/2024,Clothing,Lahore,4753.97,10,Completed,2024-01-03
+86,Sep 22 2024,Clothing,Karachi,3449.32,15,Pending,2024-09-22
+121,18-03-2024,Grocery,Lahore,3670.84,5,Pending,2024-03-18
+569,21-10-2024,Clothing,Lahore,1460.95,0,Pending,2024-10-21
+854,Sep 18 2024,Clothing,Lahore,382.11,6,Completed,2024-09-18
+186,Jul 25 2024,Clothing,Karachi,912.8,4,Completed,2024-07-25
+885,02-07-2024,Electronics,Lahore,1863.8,0,Pending,2024-07-02
+934,May 11 2024,Electronics,Karachi,3531.4,5,Completed,2024-05-11
+435,14/03/2024,Grocery,Karachi,4458.5,3,Unknown,2024-03-14
+36,2024/11/24,Clothing,Islamabad,3583.63,1,Completed,2024-11-24
+279,22/01/2024,Clothing,Lahore,191.39,16,Unknown,2024-01-22
+774,Jul 02 2024,Clothing,Unknown,1937.14,15,Completed,2024-07-02
+570,Dec 31 2024,Clothing,Lahore,3950.07,3,Completed,2024-12-31
+19,12/10/2024,Electronics,Karachi,1651.62,4,Unknown,2024-10-12
+420,2024/10/21,Electronics,Karachi,3724.46,17,Completed,2024-10-21
+610,Aug 02 2024,Electronics,Lahore,1863.66,9,Pending,2024-08-02
+892,2024/05/02,Grocery,Lahore,672.83,7,Pending,2024-05-02
+106,Sep 24 2024,Grocery,Lahore,629.47,9,Pending,2024-09-24
+10,Nov 03 2024,Grocery,Islamabad,4592.1,9,Pending,2024-11-03
+530,Apr 03 2024,Electronics,Islamabad,1979.23,14,Completed,2024-04-03
+961,24-07-2024,Clothing,Karachi,1063.6,9,Pending,2024-07-24
+983,29/05/2024,Electronics,Unknown,2644.19,13,Pending,2024-05-29
+334,Dec 27 2024,Electronics,Islamabad,1621.09,15,Pending,2024-12-27
+250,Apr 13 2024,Clothing,Islamabad,155.52,11,Completed,2024-04-13
+893,02-07-2024,Electronics,Lahore,2483.02,0,Completed,2024-07-02
+553,12-11-2024,Grocery,Karachi,3762.41,0,Completed,2024-11-12
+551,27/06/2024,Grocery,Karachi,3205.14,20,Completed,2024-06-27
+7,27/05/2024,Grocery,Lahore,4394.73,19,Completed,2024-05-27
+818,Apr 30 2024,Electronics,Lahore,449.79,13,Completed,2024-04-30
+176,2024/10/31,Electronics,Karachi,3757.95,1,Completed,2024-10-31
+55,29/05/2024,Clothing,Lahore,3703.4,14,Completed,2024-05-29
+910,Oct 26 2024,Electronics,Lahore,4055.56,4,Completed,2024-10-26
+767,29/06/2024,Grocery,Islamabad,4084.73,8,Unknown,2024-06-29
+498,Nov 08 2024,Grocery,Unknown,767.13,12,Pending,2024-11-08
+96,2024/01/12,Grocery,Karachi,3403.17,11,Completed,2024-01-12
+463,09/10/2024,Electronics,Karachi,1108.23,2,Completed,2024-10-09
+636,2024/09/30,Grocery,Unknown,2562.45,9,Completed,2024-09-30
+564,2024/02/27,Electronics,Lahore,2810.88,15,Completed,2024-02-27
+965,13-12-2024,Clothing,Lahore,3059.46,13,Completed,2024-12-13
+655,01/12/2024,Grocery,Karachi,739.5,16,Completed,2024-12-01
+439,03/10/2024,Grocery,Unknown,3731.46,10,Pending,2024-10-03
+182,Jun 15 2024,Grocery,Lahore,4244.31,9,Pending,2024-06-15
+306,Jan 13 2024,Clothing,Lahore,1972.31,4,Pending,2024-01-13
+666,Apr 17 2024,Electronics,Lahore,450.7,5,Pending,2024-04-17
+841,30-09-2024,Electronics,Islamabad,2560.62,10,Unknown,2024-09-30
+693,11-11-2024,Clothing,Islamabad,354.55,14,Completed,2024-11-11
+71,05/09/2024,Electronics,Karachi,4087.39,17,Pending,2024-09-05
+867,21/05/2024,Grocery,Islamabad,3344.62,5,Pending,2024-05-21
+454,Jul 05 2024,Electronics,Islamabad,2601.55,11,Pending,2024-07-05
+124,2024/03/27,Electronics,Unknown,3781.66,5,Unknown,2024-03-27
+147,23/09/2024,Electronics,Karachi,3614.46,10,Unknown,2024-09-23
+545,15-06-2024,Clothing,Lahore,3032.41,11,Completed,2024-06-15
+90,Jun 09 2024,Electronics,Karachi,4051.25,8,Pending,2024-06-09
+365,30-05-2024,Electronics,Karachi,1987.87,11,Pending,2024-05-30
+346,Jan 30 2024,Grocery,Islamabad,2667.59,2,Pending,2024-01-30
+683,22/08/2024,Clothing,Lahore,1347.57,14,Pending,2024-08-22
+69,10-07-2024,Clothing,Islamabad,3221.36,18,Pending,2024-07-10
+992,2024/05/03,Clothing,Lahore,3877.18,5,Pending,2024-05-03
+628,2024/07/22,Grocery,Islamabad,3876.57,4,Pending,2024-07-22
+839,04/12/2024,Electronics,Karachi,4778.3,2,Completed,2024-12-04
+83,08/11/2024,Clothing,Lahore,620.72,11,Pending,2024-11-08
+148,2024/05/03,Clothing,Islamabad,3483.23,13,Completed,2024-05-03
+45,20-04-2024,Electronics,Karachi,2823.42,19,Unknown,2024-04-20
+548,2024/01/18,Electronics,Karachi,4480.74,15,Completed,2024-01-18
+291,26/12/2024,Electronics,Lahore,3902.89,15,Pending,2024-12-26
+252,2024/12/15,Clothing,Islamabad,3754.92,0,Completed,2024-12-15
+816,2024/08/15,Grocery,Islamabad,986.34,5,Pending,2024-08-15
+955,15/05/2024,Electronics,Karachi,2407.27,11,Completed,2024-05-15
+350,Sep 22 2024,Grocery,Islamabad,3378.51,1,Completed,2024-09-22
+56,2024/05/24,Clothing,Karachi,3662.92,4,Completed,2024-05-24
+165,03-10-2024,Clothing,Islamabad,4119.04,18,Completed,2024-10-03
+875,30/03/2024,Grocery,Islamabad,242.23,0,Unknown,2024-03-30
+813,10-02-2024,Electronics,Unknown,3889.0,2,Completed,2024-02-10
+488,2024/06/28,Electronics,Lahore,4441.33,16,Pending,2024-06-28
+410,Jan 06 2024,Clothing,Karachi,4827.51,10,Pending,2024-01-06
+803,28/10/2024,Clothing,Karachi,4997.89,11,Completed,2024-10-28
+248,2024/12/13,Grocery,Lahore,2445.98,10,Completed,2024-12-13
+65,28-11-2024,Grocery,Karachi,1769.49,17,Pending,2024-11-28
+409,27-11-2024,Clothing,Karachi,2502.31,14,Unknown,2024-11-27
+108,2024/12/02,Clothing,Karachi,1802.32,20,Pending,2024-12-02
+631,11/02/2024,Electronics,Lahore,3994.53,16,Pending,2024-02-11
+968,2024/09/11,Grocery,Lahore,2274.52,0,Pending,2024-09-11
+228,2024/05/28,Electronics,Lahore,4383.46,0,Completed,2024-05-28
+581,17-06-2024,Electronics,Islamabad,4965.95,2,Pending,2024-06-17
+624,2024/03/20,Clothing,Lahore,3302.74,6,Completed,2024-03-20
+384,2024/09/25,Clothing,Karachi,791.66,15,Completed,2024-09-25
+418,Aug 27 2024,Grocery,Karachi,3500.17,12,Pending,2024-08-27
+728,2024/02/20,Electronics,Islamabad,3405.7,10,Pending,2024-02-20
+691,27/09/2024,Grocery,Islamabad,4462.05,3,Pending,2024-09-27
+637,31-03-2024,Grocery,Islamabad,651.15,14,Pending,2024-03-31
+732,2024/05/05,Electronics,Karachi,3957.61,9,Pending,2024-05-05
+240,2024/05/11,Electronics,Karachi,2741.39,4,Pending,2024-05-11
+78,May 26 2024,Clothing,Lahore,4866.5,7,Pending,2024-05-26
+678,Mar 23 2024,Electronics,Karachi,1465.26,13,Completed,2024-03-23
+243,08/05/2024,Grocery,Karachi,1036.2,6,Completed,2024-05-08
+163,04/01/2024,Clothing,Lahore,2409.78,9,Completed,2024-01-04
+765,02-08-2024,Electronics,Karachi,3071.98,0,Completed,2024-08-02
+681,10-07-2024,Electronics,Lahore,956.42,0,Completed,2024-07-10
+152,2024/07/15,Electronics,Islamabad,2380.56,5,Completed,2024-07-15
+424,2024/07/25,Grocery,Islamabad,3883.37,10,Pending,2024-07-25
+329,30-03-2024,Clothing,Islamabad,4440.93,0,Completed,2024-03-30
+260,2024/01/05,Electronics,Lahore,3726.03,17,Unknown,2024-01-05
+270,Dec 22 2024,Electronics,Islamabad,4455.02,17,Pending,2024-12-22
+374,Dec 30 2024,Clothing,Islamabad,2606.52,3,Pending,2024-12-30
+166,Apr 26 2024,Grocery,Islamabad,2373.71,8,Completed,2024-04-26
+187,16/07/2024,Electronics,Karachi,3258.24,13,Completed,2024-07-16
+598,Sep 08 2024,Electronics,Islamabad,4301.78,0,Completed,2024-09-08
+320,2024/04/30,Clothing,Lahore,2146.92,18,Completed,2024-04-30
+436,2024/12/14,Grocery,Lahore,2028.53,20,Completed,2024-12-14
+238,Jul 03 2024,Grocery,Lahore,4301.56,0,Completed,2024-07-03
+375,18/06/2024,Grocery,Lahore,4603.29,1,Completed,2024-06-18
+751,07/01/2024,Electronics,Lahore,3095.82,0,Completed,2024-01-07
+739,23/12/2024,Grocery,Karachi,3429.29,16,Completed,2024-12-23
+105,06-11-2024,Electronics,Karachi,512.98,0,Pending,2024-11-06
+909,24-10-2024,Grocery,Karachi,1499.32,15,Pending,2024-10-24
+338,Oct 19 2024,Grocery,Lahore,1755.05,9,Pending,2024-10-19
+134,Apr 10 2024,Electronics,Lahore,1834.28,20,Pending,2024-04-10
+933,01-03-2024,Electronics,Karachi,4730.53,11,Pending,2024-03-01
+390,Apr 20 2024,Clothing,Islamabad,3980.66,0,Pending,2024-04-20
+709,20-08-2024,Grocery,Karachi,4241.6,2,Pending,2024-08-20
+917,05-08-2024,Clothing,Karachi,1834.42,13,Completed,2024-08-05
+846,Jul 22 2024,Electronics,Islamabad,2160.21,15,Pending,2024-07-22
+897,22-06-2024,Grocery,Islamabad,2781.45,5,Completed,2024-06-22
+758,Dec 11 2024,Grocery,Islamabad,3593.88,12,Pending,2024-12-11
+12,2024/04/24,Electronics,Lahore,4817.35,17,Pending,2024-04-24
+877,23-11-2024,Electronics,Karachi,749.59,17,Completed,2024-11-23
+440,2024/01/11,Clothing,Karachi,557.27,17,Unknown,2024-01-11
+886,Jan 23 2024,Clothing,Lahore,850.2,9,Completed,2024-01-23
+29,10-04-2024,Grocery,Lahore,4798.24,13,Completed,2024-04-10
+341,03-11-2024,Grocery,Karachi,1347.64,13,Pending,2024-11-03
+557,25-05-2024,Electronics,Unknown,212.25,8,Completed,2024-05-25
+653,13-05-2024,Clothing,Lahore,4660.2,20,Pending,2024-05-13
+478,Oct 07 2024,Clothing,Islamabad,1737.46,15,Completed,2024-10-07
+901,08-12-2024,Electronics,Karachi,3430.45,0,Completed,2024-12-08
+292,2024/01/11,Clothing,Islamabad,3057.4,6,Pending,2024-01-11
+231,13/01/2024,Clothing,Islamabad,4619.07,18,Pending,2024-01-13
+79,18/11/2024,Electronics,Islamabad,4702.16,12,Pending,2024-11-18
+406,Dec 12 2024,Grocery,Islamabad,411.57,16,Pending,2024-12-12
+761,26-12-2024,Grocery,Islamabad,1261.13,0,Completed,2024-12-26
+588,2024/07/07,Clothing,Islamabad,4155.21,14,Pending,2024-07-07
+820,2024/07/26,Clothing,Unknown,2631.47,0,Completed,2024-07-26
+565,25-04-2024,Electronics,Islamabad,4720.5,1,Pending,2024-04-25
+502,Nov 01 2024,Grocery,Karachi,1556.49,5,Completed,2024-11-01
+633,23-10-2024,Electronics,Lahore,1480.52,0,Unknown,2024-10-23
+139,23/04/2024,Clothing,Islamabad,1949.27,19,Completed,2024-04-23
+759,24/01/2024,Clothing,Lahore,3402.39,3,Unknown,2024-01-24
+286,May 05 2024,Grocery,Karachi,4743.09,2,Completed,2024-05-05
+48,2024/04/04,Electronics,Islamabad,1636.4,19,Completed,2024-04-04
+786,Jan 29 2024,Electronics,Islamabad,1728.04,8,Pending,2024-01-29
+692,2024/10/10,Clothing,Lahore,3987.28,9,Unknown,2024-10-10
+948,2024/02/23,Electronics,Karachi,4045.94,19,Pending,2024-02-23
+618,May 02 2024,Clothing,Islamabad,1624.44,0,Completed,2024-05-02
+245,26-01-2024,Grocery,Unknown,4252.77,8,Pending,2024-01-26
+146,May 10 2024,Electronics,Lahore,3769.76,3,Pending,2024-05-10
+977,18-10-2024,Grocery,Islamabad,4775.1,9,Completed,2024-10-18
+942,Mar 12 2024,Grocery,Lahore,392.45,10,Pending,2024-03-12
+308,2024/03/02,Grocery,Islamabad,367.31,4,Unknown,2024-03-02
+297,06-12-2024,Grocery,Islamabad,4136.29,11,Completed,2024-12-06
+512,2024/03/25,Clothing,Lahore,3181.6,8,Completed,2024-03-25
+976,2024/03/15,Clothing,Lahore,4117.69,2,Unknown,2024-03-15
+851,07/11/2024,Clothing,Islamabad,1709.63,8,Completed,2024-11-07
+453,07-04-2024,Grocery,Islamabad,1137.03,8,Unknown,2024-04-07
+566,Nov 26 2024,Electronics,Karachi,3478.41,16,Pending,2024-11-26
+486,Sep 15 2024,Grocery,Lahore,2388.54,10,Completed,2024-09-15
+294,Apr 07 2024,Clothing,Islamabad,400.92,5,Pending,2024-04-07
+791,29/08/2024,Grocery,Islamabad,1800.27,0,Completed,2024-08-29
+639,07/08/2024,Electronics,Karachi,318.31,15,Completed,2024-08-07
+262,Dec 25 2024,Clothing,Lahore,1607.97,14,Completed,2024-12-25
+487,21/12/2024,Clothing,Lahore,2326.12,0,Pending,2024-12-21
+919,17/06/2024,Clothing,Karachi,4020.81,0,Unknown,2024-06-17
+42,Feb 18 2024,Clothing,Karachi,124.04,3,Pending,2024-02-18
+507,02/11/2024,Grocery,Lahore,2045.54,5,Pending,2024-11-02
+499,24/11/2024,Electronics,Lahore,1343.04,4,Pending,2024-11-24
+880,2024/07/13,Grocery,Islamabad,1972.5,12,Pending,2024-07-13
+402,Sep 10 2024,Electronics,Karachi,3516.85,13,Completed,2024-09-10
+40,2024/08/25,Grocery,Islamabad,1509.58,6,Completed,2024-08-25
+282,Aug 19 2024,Electronics,Karachi,277.34,0,Pending,2024-08-19
+608,2024/08/03,Electronics,Karachi,1476.6,7,Pending,2024-08-03
+212,2024/12/21,Clothing,Karachi,4670.14,3,Pending,2024-12-21
+408,2024/10/27,Grocery,Lahore,2500.79,15,Pending,2024-10-27
+149,20-09-2024,Clothing,Islamabad,302.29,8,Pending,2024-09-20
+635,03/03/2024,Electronics,Karachi,628.8,11,Pending,2024-03-03
+448,2024/08/13,Clothing,Karachi,1243.59,11,Completed,2024-08-13
+778,Jun 12 2024,Electronics,Karachi,4390.16,0,Pending,2024-06-12
+978,Apr 18 2024,Grocery,Islamabad,1365.87,8,Completed,2024-04-18
+452,2024/08/25,Electronics,Karachi,3585.08,0,Unknown,2024-08-25
+869,09-08-2024,Clothing,Islamabad,177.08,12,Completed,2024-08-09
+265,26-12-2024,Grocery,Karachi,3884.08,8,Pending,2024-12-26
+998,Jan 01 2024,Clothing,Lahore,545.39,8,Completed,2024-01-01
+843,23/12/2024,Clothing,Lahore,3712.01,8,Completed,2024-12-23
+314,Mar 06 2024,Clothing,Islamabad,2082.52,19,Pending,2024-03-06
+204,2024/02/24,Clothing,Islamabad,4313.33,11,Pending,2024-02-24
+662,Oct 29 2024,Grocery,Karachi,118.75,7,Completed,2024-10-29
+5,09-06-2024,Clothing,Islamabad,1332.41,12,Pending,2024-06-09
+158,Mar 27 2024,Grocery,Karachi,4569.63,3,Completed,2024-03-27
+24,2024/04/11,Clothing,Lahore,3143.27,18,Completed,2024-04-11
+423,15/06/2024,Clothing,Islamabad,3210.89,0,Completed,2024-06-15
+393,08-02-2024,Grocery,Lahore,4621.62,8,Pending,2024-02-08
+882,Dec 28 2024,Electronics,Islamabad,3380.13,4,Pending,2024-12-28
+27,02/11/2024,Grocery,Karachi,513.72,6,Completed,2024-11-02
+467,23/07/2024,Grocery,Karachi,3338.92,5,Pending,2024-07-23
+669,05-08-2024,Clothing,Lahore,929.52,6,Pending,2024-08-05
+194,Dec 19 2024,Grocery,Islamabad,1499.29,20,Pending,2024-12-19
+531,16/03/2024,Electronics,Karachi,4958.33,19,Pending,2024-03-16
+305,25-07-2024,Electronics,Islamabad,1196.0,15,Pending,2024-07-25
+61,03-08-2024,Clothing,Lahore,998.99,0,Pending,2024-08-03
+319,26/11/2024,Electronics,Lahore,3835.99,0,Completed,2024-11-26
+180,2024/07/27,Clothing,Lahore,2277.12,10,Completed,2024-07-27
+496,2024/02/20,Grocery,Karachi,4966.64,1,Unknown,2024-02-20
+87,25/06/2024,Electronics,Lahore,3917.33,0,Pending,2024-06-25
+924,2024/04/15,Electronics,Islamabad,695.2,19,Pending,2024-04-15
+643,15/10/2024,Clothing,Islamabad,1073.26,9,Pending,2024-10-15
+859,27/12/2024,Grocery,Karachi,1120.48,8,Completed,2024-12-27
+192,2024/07/11,Grocery,Lahore,3098.0,2,Pending,2024-07-11
+198,Apr 30 2024,Clothing,Lahore,2503.59,0,Pending,2024-04-30
+280,2024/01/10,Electronics,Islamabad,3862.35,7,Pending,2024-01-10
+131,09/07/2024,Electronics,Unknown,4960.13,0,Pending,2024-07-09
+727,05/12/2024,Clothing,Karachi,2407.06,16,Pending,2024-12-05
+694,May 22 2024,Electronics,Islamabad,2558.92,16,Completed,2024-05-22
+220,2024/12/11,Electronics,Karachi,4359.94,14,Pending,2024-12-11
+92,2024/04/18,Electronics,Islamabad,3740.84,0,Pending,2024-04-18
+347,07/05/2024,Grocery,Lahore,4049.17,2,Pending,2024-05-07
+603,19/06/2024,Grocery,Unknown,4626.09,6,Completed,2024-06-19
+145,09-03-2024,Electronics,Lahore,2020.01,6,Pending,2024-03-09
+703,12/05/2024,Clothing,Unknown,1737.86,8,Pending,2024-05-12
+480,2024/11/20,Clothing,Islamabad,1487.5,8,Pending,2024-11-20
+646,Aug 21 2024,Grocery,Islamabad,1988.31,9,Completed,2024-08-21
+244,2024/08/30,Electronics,Lahore,3153.73,0,Pending,2024-08-30
+437,04-10-2024,Clothing,Unknown,4503.9,20,Unknown,2024-10-04
+583,09/01/2024,Clothing,Lahore,1559.4,7,Pending,2024-01-09
+699,14/11/2024,Clothing,Karachi,3658.44,20,Pending,2024-11-14
+197,13-10-2024,Grocery,Karachi,4331.6,1,Completed,2024-10-13
+477,09-06-2024,Grocery,Islamabad,311.93,14,Pending,2024-06-09
+707,06/02/2024,Grocery,Islamabad,1265.87,5,Pending,2024-02-06
+445,09-11-2024,Electronics,Islamabad,2983.1,6,Completed,2024-11-09
+31,18/09/2024,Grocery,Karachi,3445.69,15,Completed,2024-09-18
+135,21/03/2024,Electronics,Lahore,1097.48,14,Completed,2024-03-21
+168,2024/11/14,Electronics,Lahore,1260.74,18,Completed,2024-11-14
+874,Feb 22 2024,Grocery,Islamabad,1335.61,9,Pending,2024-02-22
+162,May 29 2024,Electronics,Lahore,3294.15,9,Completed,2024-05-29
+559,14/03/2024,Electronics,Unknown,1311.22,10,Pending,2024-03-14
+657,14-02-2024,Clothing,Lahore,2529.99,20,Completed,2024-02-14
+572,2024/05/17,Clothing,Lahore,3192.8,4,Pending,2024-05-17
+81,24-03-2024,Electronics,Lahore,2623.46,1,Completed,2024-03-24
+172,2024/06/14,Electronics,Islamabad,2795.57,5,Completed,2024-06-14
+178,Aug 29 2024,Electronics,Islamabad,4670.46,16,Completed,2024-08-29
+189,21-12-2024,Clothing,Karachi,4341.63,15,Completed,2024-12-21
+535,24/12/2024,Electronics,Karachi,2909.12,7,Unknown,2024-12-24
+485,27-02-2024,Clothing,Karachi,984.32,14,Pending,2024-02-27
+848,2024/09/11,Grocery,Karachi,3705.57,3,Unknown,2024-09-11
+711,12/09/2024,Grocery,Karachi,706.04,13,Completed,2024-09-12
+667,10/12/2024,Grocery,Lahore,2185.95,16,Completed,2024-12-10
+411,27/09/2024,Clothing,Islamabad,2492.73,18,Pending,2024-09-27
+630,Jun 13 2024,Clothing,Lahore,848.09,10,Completed,2024-06-13
+232,2024/08/13,Clothing,Lahore,2131.8,5,Unknown,2024-08-13
+621,11-11-2024,Grocery,Lahore,3903.06,0,Unknown,2024-11-11
+379,28/03/2024,Clothing,Karachi,2900.6,0,Pending,2024-03-28
+596,2024/06/21,Clothing,Islamabad,305.78,7,Completed,2024-06-21
+208,2024/09/11,Electronics,Islamabad,2430.31,4,Completed,2024-09-11
+104,2024/02/18,Electronics,Karachi,4864.33,15,Completed,2024-02-18
+328,2024/07/10,Electronics,Lahore,4531.56,5,Completed,2024-07-10
+524,2024/08/08,Clothing,Karachi,4919.27,0,Pending,2024-08-08
+241,07-02-2024,Clothing,Islamabad,2835.35,5,Unknown,2024-02-07
+434,Mar 10 2024,Clothing,Lahore,216.52,10,Pending,2024-03-10
+430,Mar 03 2024,Clothing,Karachi,1064.61,0,Completed,2024-03-03
+696,2024/06/14,Electronics,Lahore,4681.84,11,Completed,2024-06-14
+465,17-12-2024,Electronics,Lahore,1744.42,0,Completed,2024-12-17
+911,02/07/2024,Electronics,Karachi,4035.24,20,Completed,2024-07-02
+118,Mar 05 2024,Grocery,Karachi,3979.24,9,Pending,2024-03-05
+471,20/01/2024,Electronics,Karachi,4756.72,15,Completed,2024-01-20
+515,12/02/2024,Grocery,Islamabad,1042.76,20,Completed,2024-02-12
+762,Sep 09 2024,Clothing,Islamabad,1380.44,7,Pending,2024-09-09
+114,Nov 01 2024,Clothing,Unknown,1657.88,11,Completed,2024-11-01
+832,2024/08/21,Grocery,Islamabad,1261.77,17,Pending,2024-08-21
+798,Sep 11 2024,Grocery,Islamabad,2945.48,13,Completed,2024-09-11
+516,2024/07/16,Grocery,Lahore,3781.94,14,Completed,2024-07-16
+209,27-07-2024,Electronics,Islamabad,3237.44,9,Pending,2024-07-27
+589,21-06-2024,Grocery,Lahore,636.25,2,Completed,2024-06-21
+847,09/07/2024,Electronics,Karachi,2860.11,0,Completed,2024-07-09
+521,06-06-2024,Grocery,Islamabad,2473.14,3,Completed,2024-06-06
+863,23/12/2024,Clothing,Lahore,205.69,20,Completed,2024-12-23
+890,Mar 21 2024,Grocery,Karachi,964.3,13,Pending,2024-03-21
+155,28/09/2024,Electronics,Karachi,4048.62,19,Completed,2024-09-28
+205,02-04-2024,Electronics,Lahore,1797.51,0,Pending,2024-04-02
+954,Apr 26 2024,Electronics,Lahore,1098.67,19,Completed,2024-04-26
+68,2024/07/03,Clothing,Islamabad,4162.36,11,Completed,2024-07-03
+80,2024/03/28,Grocery,Lahore,980.15,0,Completed,2024-03-28
+671,24/08/2024,Clothing,Islamabad,960.82,17,Completed,2024-08-24
+462,Mar 22 2024,Grocery,Karachi,4867.48,14,Pending,2024-03-22
+50,Jul 29 2024,Clothing,Islamabad,4830.62,2,Completed,2024-07-29
+210,Oct 06 2024,Grocery,Karachi,2180.59,12,Completed,2024-10-06
+753,02-06-2024,Grocery,Islamabad,1920.48,10,Completed,2024-06-02
+342,Jun 05 2024,Electronics,Karachi,2351.9,0,Completed,2024-06-05
+54,Mar 02 2024,Clothing,Islamabad,3438.88,9,Unknown,2024-03-02
+268,2024/11/14,Grocery,Unknown,4224.24,2,Completed,2024-11-14
+640,2024/09/20,Electronics,Islamabad,2970.58,3,Completed,2024-09-20
+372,2024/02/29,Electronics,Lahore,1114.54,8,Completed,2024-02-29
+353,08-06-2024,Electronics,Islamabad,2630.72,2,Pending,2024-06-08
+344,2024/07/18,Electronics,Islamabad,1761.24,17,Pending,2024-07-18
+906,Mar 24 2024,Grocery,Lahore,563.26,10,Completed,2024-03-24
+2,Nov 03 2024,Grocery,Islamabad,3938.53,18,Pending,2024-11-03
+582,Aug 27 2024,Grocery,Karachi,4742.84,9,Completed,2024-08-27
+396,2024/10/02,Electronics,Karachi,3731.55,0,Completed,2024-10-02
+490,Feb 27 2024,Grocery,Karachi,3787.59,5,Pending,2024-02-27
+318,Apr 09 2024,Grocery,Lahore,3650.65,16,Unknown,2024-04-09
+752,2024/12/16,Electronics,Islamabad,2834.94,3,Completed,2024-12-16
+642,Jul 25 2024,Clothing,Islamabad,1601.66,13,Unknown,2024-07-25
+941,28-06-2024,Electronics,Islamabad,2651.09,1,Completed,2024-06-28
+714,May 14 2024,Grocery,Islamabad,695.82,6,Pending,2024-05-14
+825,01-11-2024,Electronics,Karachi,568.31,0,Completed,2024-11-01
+858,Jun 02 2024,Electronics,Lahore,817.58,17,Completed,2024-06-02
+717,04-08-2024,Clothing,Karachi,4271.85,7,Completed,2024-08-04
+986,Apr 04 2024,Electronics,Karachi,1989.16,14,Completed,2024-04-04
+749,07-06-2024,Electronics,Islamabad,4533.11,16,Completed,2024-06-07
+51,30/04/2024,Electronics,Karachi,702.8,18,Pending,2024-04-30
+805,22-12-2024,Grocery,Karachi,4149.87,1,Completed,2024-12-22
+716,2024/10/03,Grocery,Karachi,4015.11,10,Completed,2024-10-03
+288,2024/07/18,Clothing,Islamabad,4824.15,14,Pending,2024-07-18
+737,25-03-2024,Clothing,Lahore,1729.14,17,Pending,2024-03-25
+527,07/05/2024,Clothing,Lahore,2065.27,17,Pending,2024-05-07
+830,Mar 28 2024,Grocery,Lahore,2262.36,14,Unknown,2024-03-28
+415,12/04/2024,Electronics,Lahore,450.39,3,Pending,2024-04-12
+741,08-07-2024,Grocery,Karachi,4571.96,0,Completed,2024-07-08
+277,17-02-2024,Clothing,Islamabad,3800.46,1,Pending,2024-02-17
+664,2024/06/03,Electronics,Islamabad,2311.11,8,Completed,2024-06-03
+57,01-08-2024,Clothing,Lahore,2756.57,11,Unknown,2024-08-01
+792,2024/03/16,Electronics,Islamabad,3035.84,12,Completed,2024-03-16
+735,30/03/2024,Clothing,Karachi,4149.98,0,Unknown,2024-03-30
+658,Oct 18 2024,Electronics,Karachi,2929.11,4,Completed,2024-10-18
+788,2024/09/08,Grocery,Lahore,1468.82,20,Pending,2024-09-08
+281,20-03-2024,Grocery,Karachi,4855.56,2,Completed,2024-03-20
+392,2024/11/14,Grocery,Lahore,3268.08,7,Completed,2024-11-14
+170,Feb 17 2024,Electronics,Karachi,464.15,5,Pending,2024-02-17
+828,2024/05/09,Clothing,Karachi,2426.7,18,Pending,2024-05-09
+556,2024/10/06,Clothing,Lahore,266.42,10,Completed,2024-10-06
+518,Jun 15 2024,Electronics,Karachi,2444.55,15,Completed,2024-06-15
+239,22/10/2024,Electronics,Karachi,2807.05,7,Completed,2024-10-22
+611,29/10/2024,Clothing,Islamabad,2146.16,5,Completed,2024-10-29
+313,25-06-2024,Grocery,Lahore,2334.55,1,Completed,2024-06-25
+769,30-08-2024,Electronics,Lahore,2764.57,5,Completed,2024-08-30
+429,31-07-2024,Clothing,Lahore,2647.63,10,Completed,2024-07-31
+275,22/05/2024,Grocery,Islamabad,3778.08,3,Unknown,2024-05-22
+575,13/07/2024,Clothing,Islamabad,3360.84,16,Pending,2024-07-13
+249,08-03-2024,Electronics,Lahore,1526.33,14,Completed,2024-03-08
+718,Mar 30 2024,Clothing,Karachi,3664.32,8,Completed,2024-03-30
+552,2024/09/07,Electronics,Islamabad,3905.32,9,Completed,2024-09-07
+264,2024/07/11,Clothing,Karachi,3078.86,20,Pending,2024-07-11
+253,02-07-2024,Grocery,Islamabad,3480.81,2,Pending,2024-07-02
+331,31/12/2024,Electronics,Unknown,1594.13,6,Completed,2024-12-31
+376,2024/02/01,Electronics,Karachi,3589.78,10,Completed,2024-02-01
+689,31-12-2024,Clothing,Lahore,161.97,14,Completed,2024-12-31
+179,04/02/2024,Electronics,Lahore,3103.68,10,Unknown,2024-02-04
+443,27/03/2024,Clothing,Karachi,2655.77,17,Completed,2024-03-27
+64,2024/06/10,Electronics,Lahore,4213.81,18,Completed,2024-06-10
+680,2024/03/23,Grocery,Unknown,2493.24,10,Pending,2024-03-23
+974,Aug 19 2024,Electronics,Lahore,2867.06,12,Pending,2024-08-19
+534,Aug 01 2024,Electronics,Lahore,4800.36,14,Completed,2024-08-01
+84,2024/02/24,Electronics,Islamabad,1386.6,10,Pending,2024-02-24
+458,Apr 04 2024,Clothing,Islamabad,1697.46,8,Pending,2024-04-04
+996,2024/08/30,Grocery,Lahore,2531.0,15,Completed,2024-08-30
+619,18/07/2024,Grocery,Lahore,3417.67,18,Pending,2024-07-18
+712,2024/06/13,Grocery,Unknown,2587.08,9,Pending,2024-06-13
+975,27/03/2024,Clothing,Lahore,4751.92,9,Pending,2024-03-27
+230,Jul 17 2024,Electronics,Lahore,2259.96,18,Pending,2024-07-17
+750,May 06 2024,Grocery,Karachi,2221.87,6,Pending,2024-05-06
+563,15/07/2024,Clothing,Islamabad,814.79,2,Completed,2024-07-15
+725,12-04-2024,Clothing,Karachi,2988.08,14,Completed,2024-04-12
+335,24/07/2024,Electronics,Karachi,4167.47,15,Completed,2024-07-24
+160,2024/08/17,Grocery,Lahore,1842.78,15,Pending,2024-08-17
+273,22-10-2024,Clothing,Karachi,1399.77,9,Completed,2024-10-22
+169,15-09-2024,Clothing,Islamabad,1466.75,6,Pending,2024-09-15
+755,27/10/2024,Grocery,Karachi,2994.84,5,Pending,2024-10-27
+451,03/07/2024,Clothing,Lahore,3023.66,18,Completed,2024-07-03
+688,2024/06/07,Electronics,Islamabad,1631.22,0,Completed,2024-06-07
+605,04-12-2024,Electronics,Islamabad,2953.2,1,Pending,2024-12-04
+76,2024/07/18,Clothing,Islamabad,1381.08,2,Pending,2024-07-18
+782,May 12 2024,Electronics,Islamabad,2760.3,7,Pending,2024-05-12
+811,07/07/2024,Grocery,Unknown,332.95,13,Pending,2024-07-07
+177,24-06-2024,Electronics,Islamabad,2990.55,8,Pending,2024-06-24
+617,05-10-2024,Electronics,Lahore,2180.42,4,Unknown,2024-10-05
+300,2024/06/11,Grocery,Karachi,1348.53,3,Completed,2024-06-11
+468,2024/01/11,Clothing,Islamabad,3416.77,3,Pending,2024-01-11
+554,Apr 22 2024,Clothing,Lahore,4277.58,4,Pending,2024-04-22
+343,01/08/2024,Grocery,Karachi,4115.24,0,Pending,2024-08-01
+881,18-04-2024,Clothing,Lahore,3678.16,0,Unknown,2024-04-18
+592,2024/08/13,Electronics,Unknown,1275.77,14,Pending,2024-08-13
+615,03/07/2024,Clothing,Karachi,2856.59,8,Pending,2024-07-03
+362,Mar 26 2024,Grocery,Lahore,1178.15,7,Completed,2024-03-26
+623,14/01/2024,Electronics,Islamabad,1696.95,4,Completed,2024-01-14
+766,Sep 06 2024,Grocery,Lahore,1028.56,18,Pending,2024-09-06
+903,11/02/2024,Clothing,Karachi,1018.21,5,Pending,2024-02-11
+99,16/05/2024,Grocery,Karachi,739.94,19,Pending,2024-05-16
+586,Mar 19 2024,Grocery,Lahore,2688.67,11,Pending,2024-03-19
+138,Jun 30 2024,Grocery,Lahore,626.57,5,Pending,2024-06-30
+364,2024/03/06,Clothing,Lahore,3117.46,0,Pending,2024-03-06
+357,17-08-2024,Electronics,Lahore,1503.97,12,Completed,2024-08-17
+921,28-04-2024,Electronics,Lahore,1351.86,16,Completed,2024-04-28
+459,19/01/2024,Grocery,Karachi,230.3,1,Unknown,2024-01-19
+370,Jul 03 2024,Grocery,Karachi,1712.6,2,Completed,2024-07-03
+227,21/08/2024,Electronics,Islamabad,2629.21,20,Unknown,2024-08-21
+650,Apr 18 2024,Electronics,Islamabad,369.21,20,Pending,2024-04-18
+902,Nov 27 2024,Grocery,Karachi,1588.06,15,Unknown,2024-11-27
+491,31/07/2024,Electronics,Unknown,4730.82,5,Completed,2024-07-31
+937,27-02-2024,Grocery,Karachi,4708.41,17,Completed,2024-02-27
+722,Jan 01 2024,Clothing,Lahore,3531.64,10,Pending,2024-01-01
+447,02/01/2024,Grocery,Lahore,4558.43,5,Completed,2024-01-02
+89,14-10-2024,Clothing,Karachi,4544.82,16,Pending,2024-10-14
+949,19-08-2024,Grocery,Lahore,1844.11,8,Pending,2024-08-19
+1000,2024/01/25,Electronics,Karachi,3467.35,5,Completed,2024-01-25
+159,26/03/2024,Electronics,Karachi,3562.56,18,Completed,2024-03-26
+216,2024/05/13,Clothing,Islamabad,898.61,17,Completed,2024-05-13
+323,09/04/2024,Electronics,Lahore,967.08,1,Completed,2024-04-09
+236,2024/08/24,Grocery,Lahore,1107.23,6,Unknown,2024-08-24
+760,2024/08/23,Electronics,Karachi,735.35,1,Pending,2024-08-23
+130,Mar 28 2024,Clothing,Karachi,3341.95,16,Completed,2024-03-28
+648,2024/02/13,Electronics,Karachi,3833.81,3,Completed,2024-02-13
+432,2024/11/11,Clothing,Islamabad,1484.0,10,Completed,2024-11-11
+984,2024/02/15,Electronics,Lahore,4032.41,14,Pending,2024-02-15
+217,15-05-2024,Clothing,Lahore,4373.92,8,Completed,2024-05-15
+510,Sep 10 2024,Clothing,Karachi,3729.07,0,Unknown,2024-09-10
+731,28/06/2024,Electronics,Lahore,2640.88,5,Pending,2024-06-28
+201,03-11-2024,Clothing,Unknown,4968.4,4,Pending,2024-11-03
+274,Dec 13 2024,Clothing,Lahore,2872.15,9,Pending,2024-12-13
+966,Jul 27 2024,Electronics,Islamabad,3503.73,16,Completed,2024-07-27
+808,2024/02/13,Electronics,Lahore,2382.5,19,Completed,2024-02-13
+888,2024/12/24,Clothing,Lahore,4934.33,9,Pending,2024-12-24
+947,11/06/2024,Electronics,Lahore,3654.14,6,Pending,2024-06-11
+745,09-11-2024,Clothing,Lahore,4981.38,18,Completed,2024-11-09
+111,26/08/2024,Clothing,Karachi,1440.81,13,Completed,2024-08-26
+397,23-09-2024,Grocery,Lahore,4546.43,0,Pending,2024-09-23
+184,2024/08/28,Clothing,Karachi,4108.56,4,Pending,2024-08-28
+561,17-01-2024,Grocery,Islamabad,1500.4,12,Completed,2024-01-17
+878,Sep 11 2024,Clothing,Islamabad,541.66,9,Pending,2024-09-11
+883,13/01/2024,Grocery,Karachi,3433.55,16,Unknown,2024-01-13
+223,23/01/2024,Electronics,Karachi,2747.84,0,Completed,2024-01-23
+110,Sep 07 2024,Electronics,Lahore,2455.33,12,Completed,2024-09-07
+963,04/08/2024,Clothing,Karachi,1956.57,18,Pending,2024-08-04
+73,15-05-2024,Electronics,Lahore,4994.18,1,Pending,2024-05-15
+899,22/01/2024,Electronics,Lahore,1017.97,18,Completed,2024-01-22
+742,Jul 06 2024,Clothing,Karachi,1914.84,14,Completed,2024-07-06
+412,2024/09/09,Grocery,Karachi,1020.93,13,Completed,2024-09-09
+9,26-10-2024,Grocery,Islamabad,4349.4,14,Pending,2024-10-26
+352,2024/02/14,Grocery,Lahore,4944.52,17,Unknown,2024-02-14
+157,31-07-2024,Grocery,Lahore,1297.15,2,Completed,2024-07-31
+426,Mar 25 2024,Clothing,Karachi,765.92,18,Pending,2024-03-25
+327,09/03/2024,Clothing,Islamabad,2073.22,3,Completed,2024-03-09
+772,2024/05/31,Electronics,Karachi,564.2,9,Pending,2024-05-31
+824,2024/08/22,Grocery,Unknown,3650.3,14,Pending,2024-08-22
+128,2024/02/18,Clothing,Karachi,1710.98,1,Unknown,2024-02-18
+259,25/04/2024,Clothing,Karachi,4932.42,15,Pending,2024-04-25
+627,10/01/2024,Grocery,Lahore,4879.97,13,Completed,2024-01-10
+504,2024/09/30,Grocery,Karachi,1155.89,4,Pending,2024-09-30
+836,2024/06/17,Electronics,Islamabad,3383.48,10,Completed,2024-06-17
+819,09/02/2024,Clothing,Karachi,160.1,12,Pending,2024-02-09
+971,10/12/2024,Grocery,Lahore,4667.02,8,Unknown,2024-12-10
+593,05-12-2024,Grocery,Karachi,1047.59,13,Completed,2024-12-05
+102,Jan 10 2024,Clothing,Islamabad,2623.21,20,Pending,2024-01-10
+193,20-09-2024,Clothing,Islamabad,1559.94,14,Completed,2024-09-20
+469,17-09-2024,Clothing,Islamabad,3921.91,7,Pending,2024-09-17
+783,24/08/2024,Electronics,Islamabad,1293.92,0,Completed,2024-08-24
+634,Aug 03 2024,Grocery,Islamabad,4824.24,1,Completed,2024-08-03
+95,04/03/2024,Clothing,Karachi,2914.5,13,Pending,2024-03-04
+895,23/02/2024,Clothing,Unknown,4464.24,13,Pending,2024-02-23
+466,Mar 17 2024,Electronics,Islamabad,4958.28,11,Pending,2024-03-17
+267,10/02/2024,Grocery,Unknown,1181.0,8,Completed,2024-02-10
+672,2024/02/20,Clothing,Karachi,1369.91,14,Unknown,2024-02-20
+511,08/03/2024,Grocery,Karachi,3504.78,5,Completed,2024-03-08
+513,13-02-2024,Grocery,Islamabad,4091.33,9,Completed,2024-02-13
+1,01-03-2024,Clothing,Islamabad,4761.58,4,Completed,2024-03-01
+923,02/11/2024,Grocery,Islamabad,486.27,3,Completed,2024-11-02
+167,08/01/2024,Grocery,Islamabad,2823.82,15,Pending,2024-01-08
+13,22-02-2024,Grocery,Islamabad,797.82,8,Completed,2024-02-22
+695,27/06/2024,Clothing,Lahore,3963.62,4,Pending,2024-06-27
+690,Nov 23 2024,Clothing,Islamabad,1360.38,2,Completed,2024-11-23
+237,31-05-2024,Electronics,Lahore,1047.28,13,Completed,2024-05-31
+222,Jun 28 2024,Clothing,Islamabad,149.1,14,Pending,2024-06-28
+387,11/08/2024,Electronics,Karachi,988.19,9,Completed,2024-08-11
+537,29-03-2024,Electronics,Karachi,924.82,11,Unknown,2024-03-29
+930,Mar 16 2024,Clothing,Lahore,1659.8,0,Unknown,2024-03-16
+257,02-11-2024,Electronics,Islamabad,813.98,16,Unknown,2024-11-02
+385,15-05-2024,Grocery,Lahore,1733.29,0,Pending,2024-05-15
+349,11-11-2024,Grocery,Lahore,650.74,1,Pending,2024-11-11
+773,19-09-2024,Electronics,Islamabad,2572.5,6,Completed,2024-09-19
+123,12/03/2024,Clothing,Islamabad,3495.46,5,Pending,2024-03-12
+484,2024/06/12,Clothing,Lahore,3368.87,0,Unknown,2024-06-12
+457,28-02-2024,Electronics,Unknown,1268.42,18,Pending,2024-02-28
+336,2024/04/24,Clothing,Unknown,3649.09,12,Completed,2024-04-24
+815,22/09/2024,Grocery,Karachi,176.56,9,Completed,2024-09-22
+324,2024/02/25,Clothing,Lahore,109.11,4,Unknown,2024-02-25
+461,25-04-2024,Electronics,Islamabad,1441.57,9,Completed,2024-04-25
+226,Mar 31 2024,Electronics,Karachi,4682.2,20,Pending,2024-03-31
+455,24/09/2024,Grocery,Lahore,1707.09,4,Pending,2024-09-24
+497,01-11-2024,Clothing,Islamabad,2873.58,15,Completed,2024-11-01
+126,Sep 20 2024,Clothing,Islamabad,550.75,14,Completed,2024-09-20
+115,02/04/2024,Electronics,Islamabad,4331.15,6,Completed,2024-04-02
+302,May 15 2024,Clothing,Islamabad,2038.28,5,Pending,2024-05-15
+32,2024/03/03,Grocery,Islamabad,2900.93,6,Completed,2024-03-03
+203,23/06/2024,Electronics,Islamabad,3173.96,4,Pending,2024-06-23
+558,Jan 17 2024,Electronics,Lahore,4204.09,0,Completed,2024-01-17
+11,15/10/2024,Grocery,Islamabad,2638.14,1,Pending,2024-10-15
+137,05-07-2024,Grocery,Lahore,2435.21,0,Completed,2024-07-05
+401,31-01-2024,Grocery,Karachi,1973.22,18,Completed,2024-01-31
+721,15-01-2024,Electronics,Karachi,2001.32,6,Pending,2024-01-15
+218,Apr 11 2024,Clothing,Karachi,3667.22,4,Pending,2024-04-11
+368,2024/12/28,Grocery,Karachi,1641.36,3,Unknown,2024-12-28
+719,13/05/2024,Clothing,Lahore,4188.57,16,Completed,2024-05-13
+809,16-02-2024,Clothing,Karachi,573.68,4,Completed,2024-02-16
+304,2024/06/07,Electronics,Lahore,232.35,10,Completed,2024-06-07
+22,Apr 09 2024,Grocery,Lahore,2302.03,1,Completed,2024-04-09
+174,Sep 19 2024,Clothing,Lahore,3738.65,19,Unknown,2024-09-19
+850,Jul 05 2024,Clothing,Lahore,827.05,13,Completed,2024-07-05
+980,2024/04/05,Electronics,Karachi,2060.44,16,Completed,2024-04-05
+715,14/04/2024,Clothing,Karachi,3864.25,3,Pending,2024-04-14
+188,2024/11/11,Grocery,Karachi,4568.68,18,Pending,2024-11-11
+381,31-01-2024,Clothing,Karachi,1323.1,3,Completed,2024-01-31
+989,06-07-2024,Electronics,Lahore,1493.99,10,Pending,2024-07-06
+473,12-07-2024,Grocery,Islamabad,1591.5,9,Pending,2024-07-12
+952,2024/03/08,Clothing,Unknown,640.87,3,Completed,2024-03-08
+345,14-07-2024,Clothing,Lahore,2104.32,10,Pending,2024-07-14
+30,Jan 27 2024,Clothing,Karachi,4679.26,1,Completed,2024-01-27
+845,30-01-2024,Grocery,Karachi,2536.0,5,Completed,2024-01-30
+151,29/10/2024,Grocery,Islamabad,2696.58,0,Unknown,2024-10-29
+702,May 09 2024,Clothing,Lahore,3008.24,17,Completed,2024-05-09
+207,16/02/2024,Electronics,Islamabad,2172.91,3,Pending,2024-02-16
+541,30-05-2024,Electronics,Karachi,1575.75,4,Completed,2024-05-30
+433,16-06-2024,Grocery,Islamabad,2033.98,16,Completed,2024-06-16
+191,02/06/2024,Electronics,Islamabad,3383.68,5,Pending,2024-06-02
+153,03-05-2024,Grocery,Karachi,1409.81,14,Pending,2024-05-03
+337,11-01-2024,Clothing,Islamabad,1886.07,15,Completed,2024-01-11
+796,2024/04/21,Electronics,Unknown,3579.91,12,Completed,2024-04-21
+122,Oct 20 2024,Electronics,Lahore,1473.8,10,Completed,2024-10-20
+175,28/11/2024,Clothing,Karachi,666.35,0,Completed,2024-11-28
+312,2024/02/18,Grocery,Lahore,956.78,7,Pending,2024-02-18
+607,29/07/2024,Electronics,Lahore,1423.77,9,Pending,2024-07-29
+806,Feb 12 2024,Grocery,Karachi,1052.18,16,Pending,2024-02-12
+939,04/09/2024,Grocery,Islamabad,4324.36,2,Pending,2024-09-04
+351,17/09/2024,Electronics,Lahore,4295.57,16,Completed,2024-09-17
+355,27/08/2024,Grocery,Karachi,2182.55,13,Completed,2024-08-27
+540,2024/06/17,Electronics,Lahore,4830.18,6,Pending,2024-06-17
+770,Feb 14 2024,Clothing,Lahore,3818.16,9,Pending,2024-02-14
+206,Aug 26 2024,Electronics,Islamabad,3998.74,14,Unknown,2024-08-26
+16,2024/09/02,Grocery,Islamabad,1092.4,9,Completed,2024-09-02
+629,21-05-2024,Clothing,Karachi,3700.75,4,Completed,2024-05-21
+632,2024/05/24,Electronics,Karachi,1662.0,11,Pending,2024-05-24
+931,22/01/2024,Clothing,Karachi,1376.55,14,Completed,2024-01-22
+363,29/03/2024,Clothing,Islamabad,544.93,1,Pending,2024-03-29
+283,01/09/2024,Grocery,Unknown,3502.65,4,Pending,2024-09-01
+922,Jun 25 2024,Clothing,Unknown,1207.93,18,Pending,2024-06-25
+620,2024/02/12,Electronics,Lahore,4681.8,9,Completed,2024-02-12
+383,14/07/2024,Grocery,Karachi,4285.38,0,Pending,2024-07-14
+879,21/09/2024,Clothing,Karachi,798.17,12,Pending,2024-09-21
+366,Oct 18 2024,Grocery,Karachi,2400.79,16,Pending,2024-10-18
+354,Jul 13 2024,Electronics,Karachi,4288.22,7,Unknown,2024-07-13
+522,Dec 20 2024,Electronics,Lahore,2573.14,2,Completed,2024-12-20
+920,2024/10/19,Electronics,Karachi,815.55,0,Unknown,2024-10-19
+833,09-06-2024,Clothing,Unknown,1370.02,0,Unknown,2024-06-09
+663,11/12/2024,Electronics,Karachi,225.06,1,Completed,2024-12-11
+307,23/09/2024,Grocery,Islamabad,153.82,4,Completed,2024-09-23
+35,27/11/2024,Electronics,Unknown,3276.33,2,Pending,2024-11-27
+896,2024/02/09,Clothing,Unknown,3138.72,7,Pending,2024-02-09
+838,Jan 09 2024,Grocery,Lahore,453.43,3,Pending,2024-01-09
+369,29-05-2024,Clothing,Karachi,2112.94,19,Pending,2024-05-29
+747,08/05/2024,Grocery,Lahore,2609.85,9,Pending,2024-05-08
+310,Jul 05 2024,Grocery,Karachi,4937.92,16,Pending,2024-07-05
+868,2024/08/28,Electronics,Lahore,1855.01,5,Completed,2024-08-28
+456,2024/11/26,Grocery,Karachi,3897.12,16,Pending,2024-11-26
+780,2024/06/20,Electronics,Lahore,1378.37,19,Completed,2024-06-20
+173,13-07-2024,Electronics,Islamabad,3183.42,19,Completed,2024-07-13
+900,2024/03/04,Electronics,Karachi,3426.77,2,Completed,2024-03-04
+756,2024/08/25,Electronics,Lahore,3946.99,2,Pending,2024-08-25
+710,Jul 23 2024,Electronics,Karachi,4407.45,0,Completed,2024-07-23
+904,2024/10/21,Clothing,Islamabad,1410.17,11,Pending,2024-10-21
+649,26-08-2024,Clothing,Karachi,4067.63,19,Completed,2024-08-26
+154,Oct 24 2024,Electronics,Karachi,3050.86,17,Completed,2024-10-24
+425,08-02-2024,Clothing,Unknown,1057.47,8,Completed,2024-02-08
+140,2024/12/23,Grocery,Karachi,3799.04,0,Unknown,2024-12-23
+844,2024/10/10,Electronics,Islamabad,2967.45,0,Completed,2024-10-10
+52,2024/06/28,Clothing,Islamabad,3075.55,20,Unknown,2024-06-28
+460,2024/01/25,Grocery,Islamabad,4811.29,15,Pending,2024-01-25
+891,11/11/2024,Grocery,Karachi,2382.45,16,Pending,2024-11-11
+652,2024/03/29,Grocery,Lahore,2964.48,16,Completed,2024-03-29
+500,2024/06/08,Grocery,Lahore,2535.43,18,Completed,2024-06-08
+679,08/04/2024,Clothing,Islamabad,4653.47,7,Pending,2024-04-08
+795,30/12/2024,Clothing,Karachi,1814.22,8,Completed,2024-12-30
+578,Aug 27 2024,Electronics,Karachi,4118.9,11,Completed,2024-08-27
+684,2024/06/14,Electronics,Karachi,2946.63,7,Unknown,2024-06-14
+119,07/09/2024,Electronics,Islamabad,3424.61,11,Completed,2024-09-07
+529,22-07-2024,Electronics,Lahore,4925.11,6,Completed,2024-07-22
+25,08-12-2024,Clothing,Lahore,125.14,19,Pending,2024-12-08
+377,07-06-2024,Grocery,Lahore,1896.16,12,Pending,2024-06-07
+229,21-12-2024,Electronics,Lahore,3991.77,3,Pending,2024-12-21
+538,Sep 16 2024,Grocery,Karachi,3260.1,16,Completed,2024-09-16
+853,29-08-2024,Grocery,Islamabad,3704.23,0,Pending,2024-08-29
+120,2024/11/29,Grocery,Islamabad,3114.66,18,Completed,2024-11-29
+807,07/11/2024,Grocery,Lahore,3653.43,4,Pending,2024-11-07
+927,17/02/2024,Grocery,Karachi,169.71,2,Completed,2024-02-17
+298,Oct 05 2024,Clothing,Lahore,2173.06,8,Completed,2024-10-05
+483,30/04/2024,Clothing,Lahore,2434.34,6,Completed,2024-04-30
+549,24-02-2024,Grocery,Lahore,458.86,6,Pending,2024-02-24
+309,28-04-2024,Electronics,Karachi,4343.42,13,Pending,2024-04-28
+38,Mar 23 2024,Electronics,Islamabad,1436.75,18,Unknown,2024-03-23
+495,04/09/2024,Clothing,Lahore,2203.4,18,Pending,2024-09-04
+34,Nov 02 2024,Clothing,Lahore,2782.03,0,Completed,2024-11-02
+708,2024/11/25,Clothing,Karachi,4994.74,13,Pending,2024-11-25
+972,2024/03/31,Electronics,Karachi,984.32,13,Completed,2024-03-31
+746,Oct 06 2024,Clothing,Lahore,4429.31,11,Completed,2024-10-06
+936,2024/03/17,Electronics,Lahore,1824.7,6,Pending,2024-03-17
+600,2024/01/24,Clothing,Lahore,1362.3,4,Pending,2024-01-24
+826,Dec 31 2024,Grocery,Karachi,2269.83,4,Pending,2024-12-31
+395,09/04/2024,Grocery,Islamabad,3253.38,0,Completed,2024-04-09
+793,05-12-2024,Grocery,Karachi,1808.52,17,Completed,2024-12-05
+276,2024/03/06,Clothing,Karachi,2048.45,6,Pending,2024-03-06
+857,15-08-2024,Clothing,Islamabad,136.58,0,Unknown,2024-08-15
+644,2024/02/24,Clothing,Lahore,2362.59,11,Unknown,2024-02-24
+861,27-11-2024,Clothing,Karachi,3960.26,4,Pending,2024-11-27
+441,27-01-2024,Electronics,Lahore,2320.27,0,Pending,2024-01-27
+802,Feb 04 2024,Electronics,Karachi,3947.44,5,Pending,2024-02-04
+233,23-11-2024,Grocery,Unknown,3072.26,2,Completed,2024-11-23
+413,13-05-2024,Clothing,Islamabad,2331.32,16,Unknown,2024-05-13
+428,2024/05/08,Electronics,Karachi,1191.74,2,Pending,2024-05-08
+398,Nov 29 2024,Clothing,Lahore,4900.33,14,Pending,2024-11-29
+577,30-05-2024,Clothing,Lahore,643.66,2,Pending,2024-05-30
+822,Jun 28 2024,Grocery,Islamabad,3680.1,9,Completed,2024-06-28
+388,2024/08/10,Electronics,Islamabad,4038.61,14,Unknown,2024-08-10
+964,2024/11/07,Electronics,Karachi,1174.24,13,Completed,2024-11-07
+842,Mar 04 2024,Electronics,Karachi,825.82,13,Completed,2024-03-04
+799,26/07/2024,Clothing,Karachi,1540.37,6,Unknown,2024-07-26
+754,Feb 16 2024,Electronics,Unknown,2393.2,17,Completed,2024-02-16
+790,Jun 28 2024,Electronics,Islamabad,3506.87,16,Completed,2024-06-28
+585,06-04-2024,Clothing,Lahore,2407.01,4,Completed,2024-04-06
+995,04/12/2024,Grocery,Karachi,3696.53,6,Pending,2024-12-04
+555,02/01/2024,Grocery,Lahore,430.23,9,Pending,2024-01-02
+539,11/07/2024,Clothing,Karachi,4290.07,5,Pending,2024-07-11
+367,25/07/2024,Clothing,Karachi,1698.63,14,Completed,2024-07-25
+37,26-11-2024,Grocery,Karachi,3948.5,17,Completed,2024-11-26
+673,01-10-2024,Electronics,Lahore,3715.87,6,Completed,2024-10-01
+864,2024/10/25,Electronics,Karachi,3698.27,20,Unknown,2024-10-25
+720,2024/06/30,Grocery,Lahore,171.27,16,Completed,2024-06-30
+908,2024/07/31,Electronics,Islamabad,766.02,10,Unknown,2024-07-31
+199,21/03/2024,Grocery,Islamabad,1028.6,1,Pending,2024-03-21
+494,Aug 06 2024,Grocery,Lahore,4744.78,19,Pending,2024-08-06
+213,20-11-2024,Electronics,Karachi,1663.89,20,Pending,2024-11-20
+779,16/11/2024,Electronics,Karachi,594.76,15,Pending,2024-11-16
+315,03/11/2024,Clothing,Karachi,1374.73,5,Pending,2024-11-03
+612,2024/04/22,Grocery,Islamabad,589.36,6,Completed,2024-04-22
+677,28-02-2024,Clothing,Lahore,791.28,9,Completed,2024-02-28
+75,21/09/2024,Electronics,Islamabad,614.12,0,Pending,2024-09-21
+380,2024/11/08,Electronics,Lahore,2795.43,0,Pending,2024-11-08
+414,May 13 2024,Grocery,Karachi,2095.14,9,Unknown,2024-05-13
+403,09/02/2024,Electronics,Lahore,4968.04,1,Completed,2024-02-09
+959,28/01/2024,Grocery,Lahore,314.62,3,Pending,2024-01-28
+303,28/03/2024,Electronics,Lahore,172.68,5,Unknown,2024-03-28
+472,2024/09/12,Electronics,Islamabad,330.65,13,Pending,2024-09-12
+224,2024/02/29,Clothing,Islamabad,1381.97,10,Unknown,2024-02-29
+763,13/02/2024,Electronics,Karachi,2913.73,0,Completed,2024-02-13
+132,2024/08/04,Grocery,Karachi,3554.71,0,Unknown,2024-08-04
+421,12-03-2024,Grocery,Unknown,4775.88,9,Completed,2024-03-12
+801,23-09-2024,Grocery,Islamabad,3260.42,16,Completed,2024-09-23
+269,28-05-2024,Electronics,Lahore,1451.82,15,Completed,2024-05-28
+339,22/04/2024,Clothing,Karachi,2593.33,20,Completed,2024-04-22
+66,Jun 11 2024,Electronics,Lahore,3176.5,8,Unknown,2024-06-11
+958,Oct 31 2024,Grocery,Karachi,4789.98,19,Completed,2024-10-31
+784,2024/10/10,Grocery,Lahore,2765.35,15,Completed,2024-10-10
+211,06/01/2024,Electronics,Karachi,1364.82,14,Completed,2024-01-06
+542,May 06 2024,Electronics,Karachi,1654.74,16,Pending,2024-05-06
+647,01/12/2024,Electronics,Karachi,4525.86,17,Pending,2024-12-01
+195,28/06/2024,Clothing,Islamabad,2676.2,0,Pending,2024-06-28
+953,20-11-2024,Electronics,Islamabad,1261.0,20,Pending,2024-11-20
+215,18/01/2024,Grocery,Karachi,2683.97,10,Pending,2024-01-18
+590,Feb 24 2024,Grocery,Lahore,2094.49,13,Completed,2024-02-24
+887,05/11/2024,Clothing,Karachi,4294.32,4,Completed,2024-11-05
+912,2024/12/28,Electronics,Lahore,4859.8,0,Pending,2024-12-28
+116,2024/09/27,Grocery,Islamabad,3189.65,0,Completed,2024-09-27
+373,09-07-2024,Grocery,Lahore,1363.42,1,Unknown,2024-07-09
+476,2024/02/01,Clothing,Karachi,4422.7,0,Pending,2024-02-01
+247,20/08/2024,Grocery,Lahore,1118.36,4,Completed,2024-08-20
+827,17/03/2024,Clothing,Karachi,3759.31,13,Pending,2024-03-17
+67,30/01/2024,Clothing,Islamabad,4324.32,13,Pending,2024-01-30
+704,2024/01/03,Clothing,Lahore,140.58,13,Completed,2024-01-03
+894,Jul 15 2024,Clothing,Unknown,3220.06,9,Unknown,2024-07-15
+400,2024/04/06,Clothing,Karachi,3677.67,4,Unknown,2024-04-06
+479,21/02/2024,Clothing,Unknown,2513.4,0,Completed,2024-02-21
+837,29-06-2024,Clothing,Islamabad,2558.64,17,Completed,2024-06-29
+979,09/11/2024,Grocery,Islamabad,1262.44,16,Completed,2024-11-09
+988,2024/10/13,Clothing,Karachi,4362.23,9,Pending,2024-10-13
+787,08/03/2024,Clothing,Karachi,3278.75,12,Completed,2024-03-08
+171,21/09/2024,Clothing,Islamabad,4365.8,5,Pending,2024-09-21
+506,Jul 28 2024,Electronics,Karachi,2455.86,2,Completed,2024-07-28
+985,25-11-2024,Electronics,Lahore,2728.36,12,Completed,2024-11-25
+150,Apr 04 2024,Grocery,Karachi,3867.06,19,Pending,2024-04-04
+235,27/05/2024,Electronics,Lahore,2205.78,9,Pending,2024-05-27
+651,26/04/2024,Clothing,Lahore,3122.38,8,Pending,2024-04-26
+358,May 28 2024,Clothing,Islamabad,3247.44,0,Pending,2024-05-28
+136,2024/08/07,Electronics,Islamabad,4857.87,9,Completed,2024-08-07
+46,Apr 19 2024,Clothing,Unknown,3384.51,5,Completed,2024-04-19
